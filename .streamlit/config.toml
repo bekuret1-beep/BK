@@ -1,0 +1,37 @@
+# Look and feel. Edit the colours here -- no code changes needed.
+# Restart `streamlit run app.py` after changing this file.
+
+[theme]
+base = "light"
+primaryColor = "#2E7D6B"              # teal accent: buttons, focus rings
+backgroundColor = "#F6F5F1"           # warm paper, not stark white
+secondaryBackgroundColor = "#FFFFFF"  # cards, inputs, tables
+textColor = "#1E2A2E"
+linkColor = "#2E7D6B"
+borderColor = "#E2E0D8"
+dataframeHeaderBackgroundColor = "#EFEDE6"
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#2E7D6B", "#C9743B", "#4A6FA5", "#B4813F", "#7A6BA8", "#3F8F7A"]
+
+[theme.sidebar]
+backgroundColor = "#1F2E30"           # dark rail against the light page
+secondaryBackgroundColor = "#2A3B3D"
+textColor = "#E8EDEA"
+primaryColor = "#5FBFA5"
+borderColor = "#34474A"
+linkColor = "#8FD4BF"
+
+# ---------------------------------------------------------------------------
+# Prefer dark? Comment out both blocks above and uncomment this one.
+#
+# [theme]
+# base = "dark"
+# primaryColor = "#5FBFA5"
+# backgroundColor = "#161E20"
+# secondaryBackgroundColor = "#1F2A2C"
+# textColor = "#E6EBE9"
+# borderColor = "#2E3D40"
+# baseRadius = "0.6rem"
+# ---------------------------------------------------------------------------
